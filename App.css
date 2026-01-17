@@ -1,0 +1,328 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  cursor: pointer;
+}
+
+.items ul {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+}
+
+.items ul li {
+  list-style-type: none;
+  font-size: 18px;
+  color: gray;
+}
+
+.input-text {
+  border-radius: 30px;
+  width: 700px;
+  height: 45px;
+  background-color: rgb(235, 239, 241);
+  outline: none;
+  border: none;
+  padding: 10px;
+}
+
+.main {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.logo {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 64px;
+  margin: 10px 0;
+}
+
+.para,
+p {
+  font-size: 20px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 22px;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.primary {
+  background-color: #087ea4;
+  color: white;
+  border: none;
+}
+
+
+
+.outline {
+  background-color: transparent;
+  border: 2px solid #d3d8da;
+  color: #565657;
+}
+
+
+#para,
+p {
+  color: #1a1919;
+  font-weight: bold;
+  font-size: 50px;
+}
+
+.button,
+button {
+  background-color: #087ea4;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.footer {
+  background-color: #ffffff;
+  padding: 60px 80px;
+  border-top: 1px solid #eaeaea;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-col {
+  min-width: 180px;
+}
+
+.footer-col h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #000;
+}
+
+.footer-col p {
+  font-size: 14px;
+  color: #555;
+  margin: 6px 0;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.footer-col ul li:hover {
+  color: #087ea4;
+}
+
+
+
+
+
+
+
+
+
+.page {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+  background: #f4f6fb;
+  min-height: 100vh;
+}
+
+/* LEFT : Code Box */
+.code-box {
+  width: 50%;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.code-header {
+  padding: 14px 20px;
+  background: #f1f3f6;
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+}
+
+pre {
+  margin: 0;
+  padding: 20px;
+  font-size: 14px;
+  color: #c7254e;
+  background: #fff;
+  overflow-x: auto;
+}
+
+/* RIGHT : UI Area */
+.ui-area {
+  width: 50%;
+  background: linear-gradient(135deg, #efe7ff, #e6f2ff);
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Video Card */
+.video-card {
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  width: 480px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Thumbnail */
+.thumbnail {
+  width: 140px;
+  height: 80px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #0f4c81, #1c7ed6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.play {
+  background: rgba(255,255,255,0.9);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Text */
+.video-info h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.video-info p {
+  margin: 4px 0 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Heart */
+.heart {
+  margin-left: auto;
+  font-size: 24px;
+  cursor: pointer;
+  color: #4a5873;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+} */
+
+/* .header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 40px;
+  border-bottom: 1px solid #ddd;
+} */
+
+/* .logo {
+  font-size: 24px;
+} */
+
+/* .nav span {
+  margin-left: 24px;
+  cursor: pointer;
+} */
+/* 
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+} */
+/* 
+.react-logo {
+  font-size: 64px;
+} */
+
+/* h1 {
+  margin-top: 20px;
+  font-size: 48px;
+} */
+
+/* p {
+  margin: 12px 0 24px;
+  color: #555;
+} */
+
+/* .buttons button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  margin: 0 8px;
+  cursor: pointer;
+} */
+
+/* .primary {
+  background: #0aa8ff;
+  color: white;
+} */
+/* 
+.secondary {
+  background: #e9eef2;
+} */
